@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie de Produits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Accueil SEN LOUMA">
+      <span class="brand-mark">SL</span>
+      <span>SEN LOUMA</span>
+    </a>
+
+    <div class="header-actions">
+      <button class="cart-button" type="button" aria-label="Voir le panier">
+        <span aria-hidden="true">Panier</span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Activer le mode sombre">
+        <span id="theme-icon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">Nouvelle collection 2026</span>
+      <h1>Le boin coin pour faire de bonnes affaires.</h1>
+      <p>Découvrez nos meilleures offres de beaucoup d'articles utilitaires.</p>
+      <a class="hero-link" href="#collection">Découvrir la collection <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-orbit" aria-hidden="true">
+      <div class="hero-circle"></div>
+      <span class="orbit-dot orbit-dot-one"></span>
+      <span class="orbit-dot orbit-dot-two"></span>
+    </div>
+  </section>
+
+  <main id="collection" class="products">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Sélection du moment</span>
+        <h2>Nos incontournables</h2>
+      </div>
+      <span class="product-count">3 produits</span>
+    </div>
+
+    <article class="card fade-in">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
+             alt="Casque audio Premium noir">
+        <span class="card-badge">Bestseller</span>
+      </div>
+      <div class="card-content">
+        <h2>Casque Premium</h2>
+        <p>Un son immersif avec réduction active du bruit.</p>
+        <div class="card-footer">
+          <span class="price">14 000 <small>FR</small></span>
+          <button class="buy-button" type="button" data-product="Casque Premium" aria-label="Ajouter Casque Premium au panier">
+            <span>Ajouter</span>
+            <span aria-hidden="true">+</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card fade-in">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+             alt="Smartphone Pro noir">
+        <span class="card-badge new-badge">Nouveau</span>
+      </div>
+      <div class="card-content">
+        <h2>Smartphone Pro</h2>
+        <p>Performance exceptionnelle et design élégant.</p>
+        <div class="card-footer">
+          <span class="price">350 000 <small>FR</small></span>
+          <button class="buy-button" type="button" data-product="Smartphone Pro" aria-label="Ajouter Smartphone Pro au panier">
+            <span>Ajouter</span>
+            <span aria-hidden="true">+</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card fade-in">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+             alt="Montre connectée minimaliste">
+        <span class="card-badge">Édition limitée</span>
+      </div>
+      <div class="card-content">
+        <h2>Montre Connectée</h2>
+        <p>Suivez votre santé et vos performances au quotidien.</p>
+        <div class="card-footer">
+          <span class="price">20 000 <small>FR</small></span>
+          <button class="buy-button" type="button" data-product="Montre Connectée" aria-label="Ajouter Montre Connectée au panier">
+            <span>Ajouter</span>
+            <span aria-hidden="true">+</span>
+          </button>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span class="toast-check" aria-hidden="true">✓</span>
+    <span id="toast-message">Produit ajouté au panier</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
